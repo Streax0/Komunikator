@@ -436,7 +436,7 @@ div.chat:hover {
   line-height: 1.55;
   border-radius: 20px;
   border: 1px solid rgba(255, 255, 255, 0.55);
-  background: rgba(255, 255, 255, 0.85);
+  background: rgba(120, 157, 236, 0.658);
   backdrop-filter: blur(12px);
   box-shadow: 0 22px 32px rgba(15, 23, 42, 0.15);
   color: #1e293b;
