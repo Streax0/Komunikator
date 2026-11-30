@@ -23,6 +23,7 @@ const roomStatus = document.getElementById('room-status');
 createRoomBtn.addEventListener('click', async function() {
     const roomCode = generateRoomCode();
     const data = await koddophp('create', roomCode);
+    roomStatus.style.display = 'block';
 
     if (data && data.success) {
         wyswietlPokoj(data);
