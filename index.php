@@ -40,12 +40,6 @@ $stmt->close();
             <li class="active">
                 <a href="index.php">Strona Głowna </a>
             </li>
-            <li class="active">
-                <a href="#">ex2 </a>
-            </li>
-            <li class="active">
-                <a href="#">ex3</a>
-            </li>
             <li class="right">
                 <label class="switch">
                     <input class="theme-toggle" type="checkbox" aria-label="Włącz motyw ciemny">
@@ -56,7 +50,7 @@ $stmt->close();
                 <button id="wyloguj"><strong>Wyloguj</strong></button>
             </li>
             <li class="right">
-                <a href="settings.php">&#9881</a>
+                <a id="settings-link" href="settings.php">&#9881</a>
             </li>
             <li class="right">
                 <input type="text" placeholder="⌕ Wyszukaj czat">
