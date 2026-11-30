@@ -338,8 +338,167 @@ details p{
     color:var(--gold)
 }
 
-@media (max-width:800px) {
-    #app{grid-template-columns:1fr}
-    aside{flex-direction:row;flex-wrap:wrap}
-    #log,details{display:none}
+@media (max-width: 800px) {
+    #app {
+        grid-template-columns: 1fr;
+        padding: 8px;
+    }
+
+    aside {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+
+    aside h1 {
+        width: 100%;
+        font-size: 24px;
+    }
+
+    .pl {
+        flex: 1 1 150px;
+    }
+
+    aside button {
+        flex: 1 1 120px;
+    }
+
+    #log,
+    details {
+        display: none;
+    }
+
+    .row {
+        height: 76px;
+    }
+
+    .rl {
+        width: 20px;
+    }
+
+    .rs {
+        width: 36px;
+        height: 36px;
+    }
+
+    .card {
+        width: 48px;
+        height: 70px;
+    }
+
+    #hand {
+        min-height: 112px;
+        padding-top: 8px;
+    }
+
+    #hand .card {
+        width: 62px;
+        height: 88px;
+    }
+}
+
+@media (max-width: 480px) {
+    #app {
+        padding: 4px;
+        gap: 6px;
+    }
+
+    aside {
+        gap: 6px;
+        padding: 8px;
+    }
+
+    aside h1 {
+        font-size: 20px;
+    }
+
+    .pl {
+        flex-basis: 105px;
+        padding: 6px 8px;
+    }
+
+    .big {
+        font-size: 30px;
+    }
+
+    .pl small {
+        font-size: 11px;
+    }
+
+    aside button {
+        padding: 8px;
+    }
+
+    .board {
+        gap: 3px;
+    }
+
+    .row {
+        height: 68px;
+        gap: 5px;
+        padding: 3px 5px;
+    }
+
+    .rl {
+        width: 18px;
+        font-size: 14px;
+    }
+
+    .rs,
+    .hs {
+        width: 30px;
+        height: 30px;
+        font-size: 13px;
+    }
+
+    .hs {
+        width: 18px;
+    }
+
+    .cards {
+        gap: 3px;
+    }
+
+    .card {
+        width: 42px;
+        height: 62px;
+        font-size: 8px;
+    }
+
+    .card b {
+        min-width: 18px;
+        height: 18px;
+        font-size: 10px;
+    }
+
+    #hand {
+        min-height: 96px;
+        gap: 4px;
+        padding: 6px 2px 4px;
+    }
+
+    #hand .card {
+        width: 50px;
+        height: 72px;
+        font-size: 9px;
+    }
+
+    #hand .card em {
+        font-size: 8px;
+    }
+
+    #status {
+        min-height: 18px;
+        font-size: 12px;
+    }
+
+    .ov div {
+        width: calc(100% - 24px);
+        padding: 20px 16px;
+        font-size: 18px;
+    }
+
+    .ov h2 {
+        font-size: 30px;
+    }
 }

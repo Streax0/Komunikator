@@ -419,7 +419,7 @@ div.chat:hover {
     margin: auto;
     margin-right: 25px;
     margin-top: 20%;
-    font-size: 3rem;
+    font-size: 2rem;
     font-family: arial, sans-serif;
     float: right;
 }
@@ -448,7 +448,7 @@ main div:nth-of-type(2) {
     min-height: 54px;
     padding: 12px;
     height: 95%;
-    width: 30%;
+    width: 50%;
     color: white;
     font-weight: 600;
     border-radius: 20px;
@@ -463,11 +463,19 @@ main div:nth-of-type(2) {
     float: left;
 }
 
+main div:nth-of-type(2) form {
+  width: 100%;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+}
+
 main div:nth-of-type(2) form input {
   text-align: center;
   width: 90%;
   border-radius: 25px;
   margin: 15px auto;
+  min-height: 40px;
 }
 
 main div:nth-of-type(2) form button {
@@ -475,6 +483,9 @@ main div:nth-of-type(2) form button {
   background-color: #000000ea;
   color: #fff;
   width: 25%;
+  height: 5vh;
+  margin: 15px auto;
+  margin-left: 2px;
 }
 
 main div:nth-of-type(2) ol li {
@@ -486,6 +497,7 @@ main div:nth-of-type(2) ol li {
   color: white;
   font-size: 12px;
   min-height: 25px;
+  overflow-wrap: anywhere;
 }
 
 @keyframes fadeIn {
@@ -656,18 +668,19 @@ main div:nth-of-type(2) ol li {
     pointer-events: auto; 
   }
     main div:nth-of-type(2) {
-    width: 95%;
+    width: 95% !important;
     margin: 1.5% 5px;
     float: none;
     height: 80%;
     margin-top: 5%;
+    margin-left: 2.5%;
   }
   main div:first-of-type {
     width: 95%;
     margin: 1.5% 5px;
     float: none;
     height: 10%;
-    font-size: 0.7rem;
+    font-size: 1.05rem;
   }
   footer p {
     font-size: 11px;
