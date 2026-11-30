@@ -93,7 +93,7 @@ $stmt->close();
                 <ol id="p2p-messages" aria-live="polite"></ol>
                 <form id="p2p-chat-form">
                     <input id="p2p-message" type="text" maxlength="1000" placeholder="Napisz wiadomość" autocomplete="off" required>
-                    <button type="submit">Wyślij</button>
+                    <button id="p2p-send-btn" type="submit">Wyślij</button>
                 </form>
             </div>
         </section>
