@@ -855,7 +855,8 @@ html[data-theme="dark"] #menu-div a:focus-visible {
   color: #bfdbfe;
 }
 
-html[data-theme="dark"] main div {
+html[data-theme="dark"] main div , 
+html[data-theme="dark"] #main-placeholder {
   border-color: #00195e;
   background-image: linear-gradient(
     110deg,
