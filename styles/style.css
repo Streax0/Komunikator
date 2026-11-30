@@ -447,6 +447,21 @@ div.chat:hover {
   animation: fadeIn 0.5s ease-in-out;
 }
 
+section#side {
+  display: none;
+  position: fixed;
+  top: 60px; 
+  left: 0; 
+  width: 36px; 
+  height: calc(100vh - 60px); 
+  background-color: #2563eb; 
+  z-index: 1004; 
+  text-align: center;
+  font-size: 1.5rem;
+  line-height: 36px;
+  color: white;
+}
+
 .room #room-code {
   display: block;
   margin-top: 10px;
@@ -792,6 +807,38 @@ main section div:nth-of-type(2) ol li {
   }
   footer p {
     font-size: 11px;
+  }
+
+  section#left {
+    display: none;    
+  }
+
+  section#side {
+    display: block;
+    position: fixed;
+    top: 60px; 
+    left: 0; 
+    width: max(52px, 6vw); 
+    height: calc(100vh - 80px); 
+    background-color: #2563eb; 
+    z-index: 1004; 
+    text-align: center;
+    font-size: 1.5rem;
+    line-height: 36px;
+    color: white;
+  }
+
+  section#side button {
+    width: 100%;
+    border: none;
+    background: none;
+    color: white;
+    font-size: 3rem;
+    cursor: pointer;
+  }
+  #main-placeholder {
+    left: 55%;
+    transform: translate(-10%, -50%);
   }
 }
 
