@@ -1,0 +1,3 @@
+git config --show-origin --get-regexp "^(user\.(name|email)|init\.defaultBranch|core\.editor)$"
+file:C:/Users/student/.gitconfig        user.name qtc-source
+file:C:/Users/student/.gitconfig        user.email piotradamczykwppl@gmail.com
