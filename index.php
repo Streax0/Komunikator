@@ -89,7 +89,10 @@ $stmt->close();
         <section id='main-content'>
             <div class="room">
                 <h1>Pokój</h1>
-                <p>Kod pokoju: <span id="room-code"></span></p>
+                <div>
+                    <p>Kod pokoju: <span id="room-code"></span></p>
+                    <button id="link-copy">Skopiuj Kod</button>
+                </div>
             </div>
             <div>
                 <p id="p2p-status">Łączenie...</p>
