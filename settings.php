@@ -98,15 +98,66 @@ if ($savedSettings) {
             <p>Ustawienia MENU</p>
         </div>
         <ul>
-            <li><button id="menub" value="1">Ustawienia konta</button></li>
-            <li><button id="menub" value="2">Ustawienia prywatności</button></li>
-            <li><button id="menub" value="3">Ustawienia powiadomień</button></li>
-            <li><button id="menub" value="4">Ustawienia wyglądu</button></li>
+            <li><button class="menub" value="1">Ustawienia konta</button></li>
+            <li><button class="menub" value="2">Ustawienia prywatności</button></li>
+            <li><button class="menub" value="3">Ustawienia powiadomień</button></li>
+            <li><button class="menub" value="4">Ustawienia wyglądu</button></li>
 
         </ul>
     </section>
     <main>
-
+    <section class='ekrany' id="ekran1">
+        <div>
+            <h1>Ustawienia Konta</h1>
+        </div>
+        <form id="password-form">
+            <p>Zmień hasło</p>
+            <p>Stare hasło: <input type="password" name="oldpassword" id="oldpassword" required><br></p>
+            <p>Nowe hasło: <input type="password" name="newpassword" id="newpassword" minlength="8" required><br></p>
+            <p>Potwierdź nowe hasło: <input type="password" name="confirmnewpassword" id="confirmnewpassword" minlength="8" required><br></p>
+            <button type="submit">Zmień hasło</button>
+            <p class="settings-status" role="status"></p>
+        </form>
+    </section>
+        <section class='ekrany' id="ekran2">
+            <div>
+            <h1>Ustawienia Prywatności</h1>
+        </div>
+        <form data-settings-form="aktywnosc">
+            <p>Ustawienia aktywności</p>
+            <label><input type="radio" name="activity" value="online">Online</label><br>
+            <label><input type="radio" name="activity" value="zaraz_wracam">Zaraz wracam</label><br>
+            <label><input type="radio" name="activity" value="nie_przeszkadzac">Nie przeszkadzać</label><br>
+            <label><input type="radio" name="activity" value="offline">Offline</label><br>
+            <label><input type="radio" name="activity" value="prywatne">Prywatne</label><br>
+            <button type="submit">Zapisz</button>
+            <p class="settings-status" role="status"></p>
+        </form>
+    </section>
+    <section class='ekrany' id="ekran3">
+        <div>
+            <h1>Ustawienia Powiadomień</h1>
+        </div>
+        <form data-settings-form="powiadomienia">
+            <p>Ustawienia powiadomień</p>
+            <label><input type="radio" name="notifications" value="1">Powiadomienia włączone</label><br>
+            <label><input type="radio" name="notifications" value="0">Powiadomienia wyłączone</label><br>
+            <button type="submit">Zapisz</button>
+            <p class="settings-status" role="status"></p>
+        </form>
+    </section>
+    <section class='ekrany' id="ekran4">
+        <div>
+            <h1>Ustawienia Wyglądu</h1>
+        </div>
+        <form data-settings-form="motyw">
+            <p>Ustawienia wyglądu</p>
+            <label><input type="radio" name="appearance" value="0">Motyw jasny</label><br>
+            <label><input type="radio" name="appearance" value="1">Motyw ciemny</label><br>
+            <button type="submit">Zapisz</button>
+            <p class="settings-status" role="status"></p>
+        </form>
+    </section>
     </main>
     <section id="right">
         
