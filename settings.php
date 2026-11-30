@@ -71,7 +71,7 @@ if ($savedSettings) {
                 <button id="wyloguj"><strong>Wyloguj</strong></button>
             </li>
             <li class="right">
-                <input type="text" placeholder="⌕ Wyszukaj czat">
+                <input type="text" placeholder="⌕ Wyszukaj czat [W budowie]">
             </li>
             <li id="burger" class="right">
                 <button class="burger-toggle" type="button" aria-label="Otwórz menu"

@@ -53,7 +53,7 @@ $stmt->close();
                 <a id="settings-link" href="settings.php">&#9881</a>
             </li>
             <li class="right">
-                <input type="text" placeholder="⌕ Wyszukaj czat">
+                <input type="text" placeholder="⌕ Wyszukaj czat [W budowie]">
             </li>
             <li id="burger" class="right">
                 <button class="burger-toggle" type="button" aria-label="Otwórz menu"
