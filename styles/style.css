@@ -897,3 +897,7 @@ html[data-theme="dark"] #main-placeholder {
     #133194 0%
   );
 }
+
+html[data-theme="dark"] #main-placeholder, .room h1, .room p {
+  color: #fff;
+}
