@@ -20,7 +20,7 @@ menu, nav, section {
 }
 body {
   line-height: 1;
-  background-image: url('../bg.jpg');
+  background-image: url('../imgs/bg.jpg');
   background-size: cover;
 }
 
@@ -714,7 +714,7 @@ main div:nth-of-type(2) ol li {
 
 html[data-theme="dark"] body {
   color: #e2e8f0;
-  background-image: url('../bg-dark.jpg');
+  background-image: url('../imgs/bg-dark.jpg');
 }
 
 html[data-theme="dark"] nav,

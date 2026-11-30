@@ -29,13 +29,13 @@ $stmt->close();
     <title>Message</title>
     <meta name="description" content="Komunikator na praktyki; Damian , Wujek Luki i Piotruc">
     <link rel="stylesheet" href="styles/style.css">
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/x-icon" href="./imgs/favicon.ico">
     <script src="scripts/theme.js"></script>
     <link rel="stylesheet" href="styles/shared.css">
 </head>
 <body>
     <nav>
-        <div class="logo"><img src="navikona.png" alt=""></div>
+        <div class="logo"><img src="./imgs/navikona.png" alt=""></div>
         <ol>
             <li class="active">
                 <a href="index.php">Strona Głowna </a>
@@ -101,4 +101,5 @@ $stmt->close();
 <script src="scripts/index.js"></script>
 <script src="scripts/peer.js"></script>
 <script src="scripts/room.js"></script>
+<script src="scripts/shared.js"></script>
 </html>

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bląd połączenia z bazą danych</title>
     <link rel="stylesheet" href="./styles/db-error.css">
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/x-icon" href="./imgs/favicon.ico">
 </head>
 <body>
     <main class="login-page">

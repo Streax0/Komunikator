@@ -37,13 +37,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta name="description" content="Zaloguj się do komunikatora Message">
     <title>Message | Logowanie</title>
     <link rel="stylesheet" href="styles/login.css">
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/x-icon" href="./imgs/favicon.ico">
 </head>
 <body>
     <main class="login-page">
         <section class="login-card" aria-labelledby="login-title">
             <div class="login-brand-div" aria-label="Message">
-                <img id="login-brand-image" src="logo.png" alt="Logo komunikatora Message">
+                <img id="login-brand-image" src="./imgs/logo.png" alt="Logo komunikatora Message">
                 <span id="login-brand">Message</span>
             </div>
 

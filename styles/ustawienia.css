@@ -19,7 +19,7 @@ menu, nav, section {
 }
 body {
   line-height: 1;
-  background-image: url('../bg.jpg');
+  background-image: url('../imgs/bg.jpg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -514,7 +514,7 @@ main div h1 {
 }
 
 html[data-theme="dark"] body {
-  background-image: url('../bg-dark.jpg');
+  background-image: url('../imgs/bg-dark.jpg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;

@@ -6,7 +6,7 @@
     <title>Bląd połączenia z bazą danych</title>
     <meta http-equiv="refresh" content="5;url=../logowanie.php">
     <link rel="stylesheet" href="../styles/db-error.css">
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/x-icon" href="./imgs/favicon.ico">
 </head>
 <body>
     <main class="login-page">

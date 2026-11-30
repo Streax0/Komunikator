@@ -197,7 +197,7 @@ input[type="checkbox"]:focus-visible {
     left: 50%;
     width: min(78%, 620px);
     aspect-ratio: 1;
-    background-image: url("../logo.png");
+    background-image: url("../imgs/logo.png");
     background-position: center;
     background-repeat: no-repeat;
     background-size: contain;
