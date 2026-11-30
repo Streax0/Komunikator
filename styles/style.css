@@ -477,6 +477,31 @@ main div:nth-of-type(2) {
     text-align: center;
     margin: 1.5% 20px;
     float: left;
+    overflow-y: auto;
+}
+
+::-webkit-scrollbar {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  width: 10px;
+  bborder-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  background: rgb(156, 188, 255); 
+  border-radius: 10px;
+}
+ 
+::-webkit-scrollbar-thumb {
+  background: #2563eb; 
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0b3da8; 
+  border-radius: 10px;
 }
 
 main div:nth-of-type(2) form {
