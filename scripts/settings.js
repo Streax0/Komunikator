@@ -26,6 +26,8 @@ function setCheckedValue(name, value) {
     }
 }
 
+
+// Toogle settings menu view
 const przyciski = document.querySelectorAll(".menub");
 const kartymain = document.querySelectorAll(".ekrany");
 

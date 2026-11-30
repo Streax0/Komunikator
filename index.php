@@ -82,7 +82,8 @@ $stmt->close();
         </div>
     </section>
     <section id="side">
-        <button id="sidebutton">↷⤬</button>
+        <button id="sidebutton">↷</button> 
+        <!-- ⤬ -->
     </section>
     <main>
         <p id="main-placeholder">Wybierz pokój lub utwórz nowy, aby rozpocząć rozmowę.</p>
