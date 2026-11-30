@@ -569,7 +569,7 @@ main section div:nth-of-type(2) form button:hover {
 
 main section div:nth-of-type(2) ol li {
   max-width: 78%;
-  margin: 0;
+  margin: 5px 0 5px 8px;
   border: none;
   border-radius: 18px 18px 18px 4px;
   background-color: #e2e8f0;
@@ -602,6 +602,8 @@ main section div:nth-of-type(2) ol li {
   top: 50%;
   left: 50%;
 }
+
+
 
 @keyframes fadeIn {
   from { 
