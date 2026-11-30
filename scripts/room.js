@@ -37,7 +37,7 @@ joinRoomBtn.addEventListener('click', async function() {
 });
 
 function wyswietlPokoj(data) {
-    document.getElementById('main-content').style.display = 'block';
+    document.getElementById('main-content').classList.add('room-open');
     document.querySelector("main > p").style.display = "none";
     document.getElementById('room-code').textContent = data.code;
     window.startP2PChat(data);

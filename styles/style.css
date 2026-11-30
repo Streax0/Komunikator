@@ -135,6 +135,10 @@ main > #main-content {
   box-sizing: border-box;
 }
 
+main > #main-content.room-open {
+  display: block;
+}
+
 #room-status {
   display: none;
   box-sizing: border-box;
@@ -750,11 +754,39 @@ main section div:nth-of-type(2) ol li {
     height: calc(100vh - 80px);
   }
   main {
-    width: calc(100% - clamp(150px, 38%, 280px));
+    box-sizing: border-box;
+    width: calc(100% - max(52px, 6vw));
+    margin-left: max(52px, 6vw);
     height: calc(100vh - 80px);
   }
   main > #main-content {
     height: 100%;
+    position: relative;
+  }
+  main > #main-content.room-open {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px;
+  }
+  main > #main-content.room-open > .room {
+    position: static;
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+    padding: 16px;
+    float: none;
+    flex: 0 0 auto;
+  }
+  main > #main-content.room-open > div:nth-of-type(2) {
+    position: static;
+    box-sizing: border-box;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    margin: 0;
+    float: none;
+    flex: 1 1 auto;
   }
   footer {
     font-size: 5px;
@@ -797,24 +829,12 @@ main section div:nth-of-type(2) ol li {
     transition: opacity 0.4s ease-in-out; 
     z-index: 1001;
   }
-
+  main {
+    position: relative;
+  }
   #bg-div.otwarte {
     opacity: 1;
     pointer-events: auto; 
-  }
-  main section div:nth-of-type(2) {
-    width: 95%;
-    margin: 5% 0 1.5% 2.5%;
-    float: none;
-    height: 80%;
-  }
-  main section div:first-of-type {
-    width: 95%;
-    margin: 1.5% 2.5%;
-    float: none;
-    height: auto;
-    min-height: 10%;
-    font-size: 1.05rem;
   }
   footer p {
     font-size: 11px;
@@ -846,10 +866,6 @@ main section div:nth-of-type(2) ol li {
     color: white;
     font-size: 3rem;
     cursor: pointer;
-  }
-  #main-placeholder {
-    left: 55%;
-    transform: translate(-10%, -50%);
   }
 }
 
@@ -958,6 +974,11 @@ html[data-theme="dark"] #main-placeholder {
   );
 }
 
-html[data-theme="dark"] #main-placeholder, .room h1, .room p {
+html[data-theme="dark"] #main-placeholder,
+html[data-theme="dark"] .room h1,
+html[data-theme="dark"] .room p {
   color: #fff;
+}
+html[data-theme="dark"] #side {
+  background-color: #172554;
 }
