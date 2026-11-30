@@ -69,3 +69,21 @@ function generateRoomCode() {
     crypto.getRandomValues(random);
     return Array.from(random, (byte) => characters[byte % characters.length]).join('');
 }
+
+
+const copyButton = document.getElementById('link-copy');
+if (copyButton) {
+copyButton.addEventListener('click', () => {
+    const roomCode = document.getElementById('room-code');
+    if (!roomCode) {
+        return;
+    }
+    navigator.clipboard.writeText(roomCode.textContent).then(() => {
+        copyButton.textContent = 'Skopiowano!';
+        setTimeout(() => {
+            copyButton.textContent = 'Skopiuj Kod';
+        }, 4000);
+        })
+    
+})
+}
