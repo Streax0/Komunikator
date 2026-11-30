@@ -514,6 +514,7 @@ main div:nth-of-type(2) ol li {
   font-size: 12px;
   min-height: 25px;
   overflow-wrap: anywhere;
+  padding: 5px;
 }
 
 @keyframes fadeIn {
