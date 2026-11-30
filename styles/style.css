@@ -505,9 +505,6 @@ main section div:nth-of-type(2) {
 ::-webkit-scrollbar-thumb:hover {
   background: #0b3da8; 
   border-radius: 10px;
-    #3d8afff6 0%,
-    #004ef5ea 0%
-  );
   text-align: center;
   margin: 1.5% 20px;
   float: left;
