@@ -1,18 +1,3 @@
-const roompage = {
-    strona: 
-    `<div class="room">
-        <h1>Pokój</h1>
-        <p>Kod pokoju: <span id="room-code"></span></p>
-    </div>
-    <div>
-        <p id="p2p-status">Łączenie...</p>
-        <ol id="p2p-messages" aria-live="polite"></ol>
-        <form id="p2p-chat-form">
-            <input id="p2p-message" type="text" maxlength="1000" placeholder="Napisz wiadomość" autocomplete="off" required>
-            <button type="submit">Wyślij</button>
-        </form>
-    </div>`
-};
 
 const main = document.querySelector("main");
 const createRoomBtn = document.getElementById('create-room-btn');
@@ -34,6 +19,7 @@ createRoomBtn.addEventListener('click', async function() {
 });
 
 joinRoomBtn.addEventListener('click', async function() {
+    roomStatus.style.display = 'block';
     const roomCode = roomCodeInput.value.trim().toUpperCase();
     if (!/^[A-Z0-9]{8}$/.test(roomCode)) {
         roomStatus.textContent = 'Nieprawidłowy kod pokoju. Kod powinien mieć 8 znaków.';
@@ -41,6 +27,7 @@ joinRoomBtn.addEventListener('click', async function() {
     }
 
     const data = await koddophp('join', roomCode);
+    roomStatus.style.display = 'block';
     if (data && data.success) {
         wyswietlPokoj(data);
         roomStatus.textContent = 'Dołączono do pokoju. Łączenie...';
@@ -50,7 +37,8 @@ joinRoomBtn.addEventListener('click', async function() {
 });
 
 function wyswietlPokoj(data) {
-    main.innerHTML = roompage['strona'];
+    document.getElementById('main-content').style.display = 'block';
+    document.querySelector("main > p").style.display = "none";
     document.getElementById('room-code').textContent = data.code;
     window.startP2PChat(data);
 }

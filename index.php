@@ -88,7 +88,21 @@ $stmt->close();
         </div>
     </section>
     <main>
-
+        <p id="main-placeholder">Wybierz pokój lub utwórz nowy, aby rozpocząć rozmowę.</p>
+        <section id='main-content'>
+            <div class="room">
+                <h1>Pokój</h1>
+                <p>Kod pokoju: <span id="room-code"></span></p>
+            </div>
+            <div>
+                <p id="p2p-status">Łączenie...</p>
+                <ol id="p2p-messages" aria-live="polite"></ol>
+                <form id="p2p-chat-form">
+                    <input id="p2p-message" type="text" maxlength="1000" placeholder="Napisz wiadomość" autocomplete="off" required>
+                    <button type="submit">Wyślij</button>
+                </form>
+            </div>
+        </section>
     </main>
     <section id="right">
         

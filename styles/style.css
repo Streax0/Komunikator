@@ -128,6 +128,12 @@ nav ol li input[type="text"] {
   color: #1f2937;
   transition: width 0.3s ease, box-shadow 0.3s ease;
 }
+main > #main-content {
+  display: none;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+}
 
 #room-status {
   display: none;
@@ -159,56 +165,55 @@ nav ol li input[type="text"]:focus {
 }
 
 .switch {
-position: relative;
-display: inline-block;
-width: 50px;
-height: 24px;
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 24px;
 }
 
 .switch input {
-opacity: 0;
-width: 0;
-height: 0;
+  opacity: 0;
+  width: 0;
+  height: 0;
 }
 
 .switch .slider {
-position: absolute;
-cursor: pointer;
-top: 0; 
-left: 0; 
-right: 0; 
-bottom: 0;
-background-color: #eff6ff;
-transition: .4s;
+  position: absolute;
+  cursor: pointer;
+  top: 0; 
+  left: 0; 
+  right: 0; 
+  bottom: 0;
+  background-color: #eff6ff;
+  transition: .4s;
 }
 
 .switch .slider:before {
-position: absolute;
-content: "";
-height: 18px; 
-width: 18px;
-left: 3px; 
-bottom: 3px;
-background-color: #2563eb;
-transition: .4s;
+  position: absolute;
+  content: "";
+  height: 18px; 
+  width: 18px;
+  left: 3px; 
+  bottom: 3px;
+  background-color: #2563eb;
+  transition: .4s;
 }
 
 .switch input:checked + .slider {
-background-color: #213b50;
+  background-color: #213b50;
 }
 
 .switch input:checked + .slider::before {
-transform: translateX(26px);
+  transform: translateX(26px);
 }
 
 .switch .slider.round {
-border-radius: 24px;
+  border-radius: 24px;
 }
 
 .switch .slider.round::before {
-border-radius: 50%;
+  border-radius: 50%;
 }
-
 
 nav ol li#burger {
   display: none;
@@ -265,24 +270,24 @@ main {
 }
 
 section#left div button {
-    box-sizing: border-box;
-    width: 100%;
-    min-height: 54px;
-    padding: 12px;
-    color: white;
-    font-weight: 600;
-    line-height: 1.35;
-    border-radius: 10px;
-    border: 1px solid rgb(255 255 255 / 45%);
-    background-color: rgb(255 255 255 / 12%);
-    text-align: center;
-    cursor: pointer;
-    transition: background-color 0.2s ease, border-color 0.2s ease;
-    margin: 10px 0;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 54px;
+  padding: 12px;
+  color: white;
+  font-weight: 600;
+  line-height: 1.35;
+  border-radius: 10px;
+  border: 1px solid rgb(255 255 255 / 45%);
+  background-color: rgb(255 255 255 / 12%);
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+  margin: 10px 0;
 }
 
 section#left div button:hover {
-     background-image: linear-gradient(
+  background-image: linear-gradient(
     110deg,
     rgb(255 255 255 / 8%),
     rgb(255 255 255 / 35%),
@@ -295,19 +300,19 @@ section#left div button:hover {
 
 section#left div input {
   box-sizing: border-box;
-    width: 100%;
-    min-height: 34px;
-    padding: 12px;
-    color: white;
-    font-weight: 500;
-    line-height: 1.35;
-    border-radius: 40px;
-    border: 1px solid rgb(255 255 255 / 30%);
-    background-color: rgb(255 255 255 / 6%);
-    text-align: center;
-    cursor: cell;
-    transition: background-color 0.2s ease, border-color 0.2s ease;
-    margin: 5px 0;
+  width: 100%;
+  min-height: 34px;
+  padding: 12px;
+  color: white;
+  font-weight: 500;
+  line-height: 1.35;
+  border-radius: 40px;
+  border: 1px solid rgb(255 255 255 / 30%);
+  background-color: rgb(255 255 255 / 6%);
+  text-align: center;
+  cursor: cell;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+  margin: 5px 0;
 }
 
 section#left div input::placeholder {
@@ -328,39 +333,40 @@ section#left div input:hover {
 }
 
 footer {
-    background-color: #2563eb;
-    clear: both;
-    height: 20px;
-    overflow: hidden;
-    text-align: center;
-    color: white;
-    position: fixed;
-    bottom: 0;
-    width: 100%;
+  background-color: #2563eb;
+  clear: both;
+  height: 20px;
+  overflow: hidden;
+  text-align: center;
+  color: white;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
 }
 
 footer p {
-    margin: 0;
-    padding-top: 4px;
-    font-size: 14px;
+  margin: 0;
+  padding-top: 4px;
+  font-size: 14px;
 }
 
 footer a {
-    color: rgb(236, 218, 218);
-    text-decoration: none;
-    font-weight: 600;
+  color: rgb(236, 218, 218);
+  text-decoration: none;
+  font-weight: 600;
 }
 
 .gwint:hover {
-    background-color: rgb(25, 95, 112);
-    text-shadow: 1px 1px 1px black;
-    opacity: 0.1;
+  background-color: rgb(25, 95, 112);
+  text-shadow: 1px 1px 1px black;
+  opacity: 0.1;
 }
 
 .gwint {
-    text-decoration: none;
-    opacity: 0;
+  text-decoration: none;
+  opacity: 0;
 }
+
 #bg-div, #menu-div {
   display: none;
 }
@@ -416,77 +422,74 @@ div.chat:hover {
 
 .room {
   box-sizing: border-box;
-    width: 35%;
-    min-height: 54px;
-    padding: 12px;
-    color: white;
-    font-weight: 800;
-    line-height: 1.55;
-    border-radius: 40px;
-    border: 2px solid #0245d6ea;
-    background-image: linear-gradient(
+  width: 35%;
+  min-height: 54px;
+  padding: 12px;
+  color: white;
+  font-weight: 800;
+  line-height: 1.55;
+  border-radius: 40px;
+  border: 2px solid #0245d6ea;
+  background-image: linear-gradient(
     110deg,
-        #0245d6ea 0%,
-        #004ef5ea 0%
-    );
-    text-align: center;
-    cursor: cell;
-    transition: background-color 0.2s ease, border-color 0.2s ease;
-    margin: auto;
-    margin-right: 25px;
-    margin-top: 20%;
-    font-size: 2rem;
-    font-family: arial, sans-serif;
-    float: right;
-}
-
-.room {
+    #0245d6ea 0%,
+    #004ef5ea 0%
+  );
+  text-align: center;
+  cursor: cell;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+  margin: auto;
+  margin-right: 25px;
+  margin-top: 20%;
+  font-size: 2rem;
+  font-family: arial, sans-serif;
+  float: right;
   animation: fadeIn 0.5s ease-in-out;
 }
 
 p#room-status {
   box-sizing: border-box;
-    min-height: 54px;
-    padding: 12px;
-    color: white;
-    font-weight: 800;
-    border-radius: 25px;
-    border: 2px solid #0245d6ea;
-    width: 100%;
-    background-color: rgb(255 255 255 / 12%);
-    text-align: center;
-    margin: 5px 0;
-    margin-top: 10px;
+  min-height: 54px;
+  padding: 12px;
+  color: white;
+  font-weight: 800;
+  border-radius: 25px;
+  border: 2px solid #0245d6ea;
+  width: 100%;
+  background-color: rgb(255 255 255 / 12%);
+  text-align: center;
+  margin: 5px 0;
+  margin-top: 10px;
 }
 
-main div:nth-of-type(2) {
-   box-sizing: border-box;
-    min-height: 54px;
-    padding: 12px;
-    height: 95%;
-    width: 50%;
-    color: white;
-    font-weight: 600;
-    border-radius: 20px;
-    border: 2px solid #002e92ea;
-     background-image: linear-gradient(
+main section div:nth-of-type(2) {
+  box-sizing: border-box;
+  min-height: 54px;
+  padding: 12px;
+  height: 95%;
+  width: 50%;
+  color: white;
+  font-weight: 600;
+  border-radius: 20px;
+  border: 2px solid #002e92ea;
+  background-image: linear-gradient(
     110deg,
-        #3d8afff6 0%,
-        #004ef5ea 0%
-    );
-    text-align: center;
-    margin: 1.5% 20px;
-    float: left;
+    #3d8afff6 0%,
+    #004ef5ea 0%
+  );
+  text-align: center;
+  margin: 1.5% 20px;
+  float: left;
 }
 
-main div:nth-of-type(2) form {
+main section div:nth-of-type(2) form {
   width: 100%;
   text-align: center;
   display: flex;
   justify-content: center;
 }
 
-main div:nth-of-type(2) form input {
+main section div:nth-of-type(2) form input {
   text-align: center;
   width: 90%;
   border-radius: 25px;
@@ -494,7 +497,7 @@ main div:nth-of-type(2) form input {
   min-height: 40px;
 }
 
-main div:nth-of-type(2) form button {
+main section div:nth-of-type(2) form button {
   border-radius: 15px;
   background-color: #000000ea;
   color: #fff;
@@ -504,11 +507,10 @@ main div:nth-of-type(2) form button {
   margin-left: 2px;
 }
 
-main div:nth-of-type(2) ol li {
+main section div:nth-of-type(2) ol li {
   margin-top: 4px;
   border: 1px solid rgb(1, 0, 49);
   border-radius: 20px;
-  padding: 2px 3px;
   background-color: #172554;
   color: white;
   font-size: 12px;
@@ -516,6 +518,7 @@ main div:nth-of-type(2) ol li {
   overflow-wrap: anywhere;
   padding: 5px;
 }
+
 
 @keyframes fadeIn {
   from { 
@@ -635,8 +638,8 @@ main div:nth-of-type(2) ol li {
     width: calc(100% - clamp(150px, 38%, 280px));
     height: calc(100vh - 80px);
   }
-  section {
-    height: 80%;
+  main > #main-content {
+    height: 100%;
   }
   footer {
     font-size: 5px;
@@ -684,29 +687,24 @@ main div:nth-of-type(2) ol li {
     opacity: 1;
     pointer-events: auto; 
   }
-    main div:nth-of-type(2) {
-    width: 95% !important;
-    margin: 1.5% 5px;
+  main section div:nth-of-type(2) {
+    width: 95%;
+    margin: 5% 0 1.5% 2.5%;
     float: none;
     height: 80%;
-    margin-top: 5%;
-    margin-left: 2.5%;
   }
-  main div:first-of-type {
+  main section div:first-of-type {
     width: 95%;
-    margin: 1.5% 5px;
+    margin: 1.5% 2.5%;
     float: none;
-    height: 10%;
+    height: auto;
+    min-height: 10%;
     font-size: 1.05rem;
   }
   footer p {
     font-size: 11px;
   }
 }
-
-
-
-
 
 @media (max-width: 480px) {
   nav {
@@ -741,6 +739,7 @@ main div:nth-of-type(2) ol li {
     padding: 12px;
   }
 }
+
 
 html[data-theme="dark"] body {
   color: #e2e8f0;
