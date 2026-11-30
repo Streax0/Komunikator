@@ -15,8 +15,9 @@
             <blockquote>
                 <q id="guote">Wartałoby nadbudować zadanie. Biermy się do roboty! ~ BW</q>
             </blockquote>
+            <p class="subtitle">Próba przekierowania do strony logowania nastąpi za 5 sekund.</p>
+            <button id='GwentBTN'>Szybka Partyjka w Gwinta ?</button>
         </section>
-
         <aside class="login-intro" aria-label="Informacje o komunikatorze">
             <div class="intro-content">
                 <p class="eyebrow">Twój komunikator</p>
@@ -29,4 +30,10 @@
         </aside>
     </main>
     </body>
+    <script>
+        const klikanie = document.getElementById("GwentBTN").addEventListener('click', () => {
+            window.location.replace("../indexgwint.php")
+        })
+
+    </script>
     </html>

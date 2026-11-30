@@ -1,7 +1,3 @@
-<?php
-require_once './db/db.php';
-?>
-
 
 <!DOCTYPE html>
 <html lang="en">
@@ -15,6 +11,12 @@ require_once './db/db.php';
 <body>
 <div id="app"></div>
 
+<button id="dbconnect">Wróć do łącza z bazą danych</button>
 </body>
 <script src="scripts/indexgwent.js"></script>
+<script>
+    document.getElementById("dbconnect").addEventListener('click', () => {
+        window.location.replace("./logowanie.php");
+    });
+</script>
 </html>

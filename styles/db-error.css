@@ -197,7 +197,7 @@ input[type="checkbox"]:focus-visible {
     left: 50%;
     width: min(78%, 620px);
     aspect-ratio: 1;
-    background-image: url("../imgs/logo.png");
+    background-image: url("../logo.png");
     background-position: center;
     background-repeat: no-repeat;
     background-size: contain;
@@ -247,6 +247,19 @@ input[type="checkbox"]:focus-visible {
     height: 280px;
     top: -120px;
     right: 12%;
+}
+
+
+#GwentBTN {
+    min-height: 44px;
+    padding: 10px 16px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 150ms ease, transform 150ms ease;
+    margin-top: 40px ;
 }
 
 @media (max-width: 760px) {
