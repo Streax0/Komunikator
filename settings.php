@@ -61,12 +61,6 @@ if ($savedSettings) {
             <li class="active">
                 <a href="index.php">Strona Głowna </a>
             </li>
-            <li class="active">
-                <a href="#">ex2 </a>
-            </li>
-            <li class="active">
-                <a href="#">ex3</a>
-            </li>
             <li class="right">
                 <label class="switch">
                     <input class="theme-toggle" type="checkbox" aria-label="Włącz motyw ciemny">
@@ -98,10 +92,10 @@ if ($savedSettings) {
             <p>Ustawienia MENU</p>
         </div>
         <ul>
-            <li><button class="menub" value="1">Ustawienia konta</button></li>
-            <li><button class="menub" value="2">Ustawienia prywatności</button></li>
-            <li><button class="menub" value="3">Ustawienia powiadomień</button></li>
-            <li><button class="menub" value="4">Ustawienia wyglądu</button></li>
+            <li><button class="menub" >Ustawienia konta</button></li>
+            <li><button class="menub" >Ustawienia prywatności</button></li>
+            <li><button class="menub" >Ustawienia powiadomień</button></li>
+            <li><button class="menub" >Ustawienia wyglądu</button></li>
 
         </ul>
     </section>
