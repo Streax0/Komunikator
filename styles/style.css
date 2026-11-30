@@ -688,10 +688,6 @@ main div:nth-of-type(2) ol li {
   }
 }
 
-
-
-
-
 @media (max-width: 480px) {
   nav {
     padding: 0 8px;
@@ -723,6 +719,23 @@ main div:nth-of-type(2) ol li {
     width: 100%;
     margin: 8px 0;
     padding: 12px;
+  }
+}
+
+@media (max-width: 400px) {
+  .room {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 380px) {
+  .room p , h1 {
+    font-size: 0.82rem;
+  }
+  main div:nth-of-type(2) button {
+    height: 7vh !important;
+    margin-left: 3px !important;
+    padding: 3px;
   }
 }
 
