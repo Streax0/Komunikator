@@ -201,7 +201,20 @@ function bindPasswordForm() {
         }
     });
 }
+setCheckedValue("activity", savedSettings.aktywnosc);
+setCheckedValue("notifications", String(savedSettings.powiadomienia ?? 1));
+setCheckedValue("appearance", String(savedSettings.motyw ?? 0));
+setCheckedValue("appearance", String(savedSettings.motyw ?? 0));
 
+const themeToggle = document.querySelector(".theme-toggle");
+if (themeToggle) {
+    themeToggle.checked = Number(savedSettings.motyw) === 1;
+}
+
+
+
+bindPasswordForm();
+bindSettingsForm();
 
 
 
