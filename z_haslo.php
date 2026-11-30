@@ -15,6 +15,7 @@
                 <q id="guote">Wartałoby nadbudować zadanie. Biermy się do roboty! ~ BW</q>
             </blockquote>
             <button id="przycisk">Powrót do wcześniejszej Strony</button>
+            <button id='GwentBTN'>Szybka Partyjka w Gwinta ?</button>
         </section>
 
         <aside class="login-intro" aria-label="Informacje o komunikatorze">
@@ -30,11 +31,13 @@
     </main>
     </body>
     <script>
-        const naklikniety = document.getElementById("przycisk").addEventListener('click', przekierowanie)
-
-        function przekierowanie() {
+        const naklikniety = document.getElementById("przycisk").addEventListener('click', () => {
             window.location.replace("index.php")
-        }
+        })
+        const klikanie = document.getElementById("GwentBTN").addEventListener('click', () => {
+            window.location.replace("../indexgwint.php")
+        })
+
     </script>
     </html>
 
