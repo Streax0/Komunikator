@@ -671,6 +671,19 @@ main form input[type="radio"]:focus-visible {
   outline-offset: 3px;
 }
 
+#ekran1 {
+  display: block;
+}
+#ekran2 {
+  display: none;
+}
+#ekran3 {
+  display: none;
+}
+#ekran4 {
+  display: none;
+}
+
 #password-form p {
   display: grid;
   grid-template-columns: 180px minmax(0, 1fr);
