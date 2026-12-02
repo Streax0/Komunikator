@@ -82,8 +82,8 @@ $stmt->close();
         </div>
         <section class="saved-rooms">
             <h2>Zapisane pokoje</h2>
-            <div id="saved-rooms-list"></div>
-            <p id="saved-rooms-status" aria-live="polite"></p>
+            <div class="saved-rooms-list"></div>
+            <p class="saved-rooms-status" aria-live="polite"></p>
         </section>
     </section>
     <section id="side">
@@ -98,6 +98,11 @@ $stmt->close();
             <button class="join-room-btn">Dołącz do Pokoju</button>
             <p class="room-status"></p>
         </div>
+        <section class="saved-rooms">
+            <h2>Zapisane pokoje</h2>
+            <div class="saved-rooms-list"></div>
+            <p class="saved-rooms-status" aria-live="polite"></p>
+        </section>
         </div>
     </section>
     <main>

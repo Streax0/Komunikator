@@ -4,8 +4,8 @@ const roomNameInput = document.getElementById('room-name');
 const roomExpirationInput = document.getElementById('room-expiration');
 const saveRoomSettingsBtn = document.getElementById('save-room-settings');
 let activeRoomStatus = document.querySelector('.room-status');
-const savedRoomsList = document.getElementById('saved-rooms-list');
-const savedRoomsStatus = document.getElementById('saved-rooms-status');
+const savedRoomsLists = document.querySelectorAll('.saved-rooms-list');
+const savedRoomsStatuses = document.querySelectorAll('.saved-rooms-status');
 
 document.querySelectorAll('.room-controls').forEach((controls) => {
     const createRoomBtn = controls.querySelector('.create-room-btn');
@@ -80,42 +80,54 @@ function wyswietlPokoj(data) {
 }
 
 async function loadSavedRooms() {
-    savedRoomsStatus.textContent = 'Ładowanie pokoi...';
+    setSavedRoomsStatus('Ładowanie pokoi...');
     const data = await koddophp('list');
 
     if (!data || !data.success) {
-        savedRoomsStatus.textContent = 'Nie udało się pobrać zapisanych pokoi.';
+        setSavedRoomsStatus('Nie udało się pobrać zapisanych pokoi.');
         return;
     }
 
-    savedRoomsList.replaceChildren();
+    savedRoomsLists.forEach((list) => list.replaceChildren());
     if (data.rooms.length === 0) {
-        savedRoomsStatus.textContent = 'Nie masz jeszcze zapisanych pokoi.';
+        setSavedRoomsStatus('Nie masz jeszcze zapisanych pokoi.');
         return;
     }
 
-    savedRoomsStatus.textContent = '';
+    setSavedRoomsStatus('');
     data.rooms.forEach((room) => {
-        const button = document.createElement('button');
-        button.type = 'button';
-        button.className = 'saved-room-button';
-        button.textContent = room.name;
-        button.title = `Kod pokoju: ${room.code}`;
-        button.addEventListener('click', async function() {
-            button.disabled = true;
-            const openedRoom = await koddophp('open', null, null, room.room_id);
-            button.disabled = false;
-
-            if (openedRoom && openedRoom.success) {
-                wyswietlPokoj(openedRoom);
-                activeRoomStatus.textContent = `Otwarto pokój „${openedRoom.name}”.`;
-                activeRoomStatus.style.display = 'block';
-            } else {
-                await loadSavedRooms();
-                savedRoomsStatus.textContent = 'Nie można otworzyć pokoju. Może być wygasły lub niedostępny.';
-            }
+        savedRoomsLists.forEach((list) => {
+            list.appendChild(createSavedRoomButton(room));
         });
-        savedRoomsList.appendChild(button);
+    });
+}
+
+function createSavedRoomButton(room) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'saved-room-button';
+    button.textContent = room.name;
+    button.title = `Kod pokoju: ${room.code}`;
+    button.addEventListener('click', async function() {
+        button.disabled = true;
+        const openedRoom = await koddophp('open', null, null, room.room_id);
+        button.disabled = false;
+        if (openedRoom && openedRoom.success) {
+            wyswietlPokoj(openedRoom);
+            activeRoomStatus.textContent = `Otwarto pokój „${openedRoom.name}”.`;
+            activeRoomStatus.style.display = 'block';
+        } else {
+            await loadSavedRooms();
+            setSavedRoomsStatus('Nie można otworzyć pokoju. Może być wygasły lub niedostępny.');
+        }
+    });
+
+    return button;
+}
+
+function setSavedRoomsStatus(message) {
+    savedRoomsStatuses.forEach((status) => {
+        status.textContent = message;
     });
 }
 
