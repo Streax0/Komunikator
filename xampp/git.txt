@@ -1,3 +1,3 @@
 git config --show-origin --get-regexp "^(user\.(name|email)|init\.defaultBranch|core\.editor)$"
-file:C:/Users/student/.gitconfig        user.name username
-file:C:/Users/student/.gitconfig        user.email email
+file:C:/Users/student/.gitconfig        user.name Streax0
+file:C:/Users/student/.gitconfig        user.email damian.2008pod@gmail.com

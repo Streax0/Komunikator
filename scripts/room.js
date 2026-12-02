@@ -1,39 +1,40 @@
 
-const main = document.querySelector("main");
-const createRoomBtn = document.getElementById('create-room-btn');
-const joinRoomBtn = document.getElementById('join-room-btn');
-const roomCodeInput = document.getElementById('room-code-input');
-const roomStatus = document.getElementById('room-status');
+document.querySelectorAll('.room-controls').forEach((controls) => {
+    const createRoomBtn = controls.querySelector('.create-room-btn');
+    const joinRoomBtn = controls.querySelector('.join-room-btn');
+    const roomCodeInput = controls.querySelector('.room-code-input');
+    const roomStatus = controls.querySelector('.room-status');
 
-createRoomBtn.addEventListener('click', async function() {
-    const roomCode = generateRoomCode();
-    const data = await koddophp('create', roomCode);
-    roomStatus.style.display = 'block';
+    createRoomBtn.addEventListener('click', async function() {
+        const roomCode = generateRoomCode();
+        const data = await koddophp('create', roomCode);
+        roomStatus.style.display = 'block';
 
-    if (data && data.success) {
-        wyswietlPokoj(data);
-        roomStatus.textContent = 'Pokój utworzony. Czekam na drugą osobę.';
-    } else {
-        roomStatus.textContent = 'Nie udało się utworzyć pokoju.';
-    }
-});
+        if (data && data.success) {
+            wyswietlPokoj(data);
+            roomStatus.textContent = 'Pokój utworzony. Czekam na drugą osobę.';
+        } else {
+            roomStatus.textContent = 'Nie udało się utworzyć pokoju.';
+        }
+    });
 
-joinRoomBtn.addEventListener('click', async function() {
-    roomStatus.style.display = 'block';
-    const roomCode = roomCodeInput.value.trim().toUpperCase();
-    if (!/^[A-Z0-9]{8}$/.test(roomCode)) {
-        roomStatus.textContent = 'Nieprawidłowy kod pokoju. Kod powinien mieć 8 znaków.';
-        return;
-    }
+    joinRoomBtn.addEventListener('click', async function() {
+        roomStatus.style.display = 'block';
+        const roomCode = roomCodeInput.value.trim().toUpperCase();
+        if (!/^[A-Z0-9]{8}$/.test(roomCode)) {
+            roomStatus.textContent = 'Nieprawidłowy kod pokoju. Kod powinien mieć 8 znaków.';
+            return;
+        }
 
-    const data = await koddophp('join', roomCode);
-    roomStatus.style.display = 'block';
-    if (data && data.success) {
-        wyswietlPokoj(data);
-        roomStatus.textContent = 'Dołączono do pokoju. Łączenie...';
-    } else {
-        roomStatus.textContent = 'Nie udało się dołączyć do pokoju.';
-    }
+        const data = await koddophp('join', roomCode);
+        roomStatus.style.display = 'block';
+        if (data && data.success) {
+            wyswietlPokoj(data);
+            roomStatus.textContent = 'Dołączono do pokoju. Łączenie...';
+        } else {
+            roomStatus.textContent = 'Nie udało się dołączyć do pokoju.';
+        }
+    });
 });
 
 function wyswietlPokoj(data) {

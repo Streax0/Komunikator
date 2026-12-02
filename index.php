@@ -74,16 +74,26 @@ $stmt->close();
             <a href=""></a>
             <p id="placeholder">Witaj, <?php echo htmlspecialchars($wynik['imie'], ENT_QUOTES, "UTF-8"); ?> <?php echo htmlspecialchars($wynik['nazwisko'], ENT_QUOTES, "UTF-8"); ?>!</p>
         </div>
-        <div>
-            <button id="create-room-btn">Utwórz Pokój</button>
-            <input type="text" id="room-code-input" placeholder="Wprowadź kod pokoju">
-            <button id="join-room-btn">Dołącz do Pokoju</button>
-            <p id="room-status"></p>
+        <div class="room-controls">
+            <button class="create-room-btn">Utwórz Pokój</button>
+            <input type="text" class="room-code-input" placeholder="Wprowadź kod pokoju">
+            <button class="join-room-btn">Dołącz do Pokoju</button>
+            <p class="room-status"></p>
         </div>
     </section>
     <section id="side">
         <button id="sidebutton">↷</button> 
-        <!-- ⤬ -->
+        <div id="side-content">
+        <!-- debug -->
+        <p id="side-placeholder">Side Panel</p>
+        <!-- debug -->
+        <div class="room-controls">
+            <button class="create-room-btn">Utwórz Pokój</button>
+            <input type="text" class="room-code-input" placeholder="Wprowadź kod pokoju">
+            <button class="join-room-btn">Dołącz do Pokoju</button>
+            <p class="room-status"></p>
+        </div>
+        </div>
     </section>
     <main>
         <p id="main-placeholder">Wybierz pokój lub utwórz nowy, aby rozpocząć rozmowę.</p>
