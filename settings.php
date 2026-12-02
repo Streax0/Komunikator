@@ -49,10 +49,10 @@ if ($savedSettings) {
     <title>Message</title>
     <meta name="description" content="Komunikator na praktyki; Damian , Wujek Luki i Piotruc">
     <meta name="csrf-token" content="<?= htmlspecialchars($_SESSION['settings_csrf'], ENT_QUOTES, 'UTF-8') ?>">
+    <link rel="stylesheet" href="styles/shared.css">
     <link rel="stylesheet" href="styles/ustawienia.css">
     <link rel="icon" type="image/x-icon" href="./imgs/favicon.ico">
     <script src="scripts/theme.js"></script>
-    <link rel="stylesheet" href="styles/shared.css">
 </head>
 <body>
     <nav>

@@ -28,10 +28,10 @@ $stmt->close();
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Message</title>
     <meta name="description" content="Komunikator na praktyki; Damian , Wujek Luki i Piotruc">
+    <link rel="stylesheet" href="styles/shared.css">
     <link rel="stylesheet" href="styles/style.css">
     <link rel="icon" type="image/x-icon" href="./imgs/favicon.ico">
     <script src="scripts/theme.js"></script>
-    <link rel="stylesheet" href="styles/shared.css">
 </head>
 <body>
     <nav>
