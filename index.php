@@ -35,7 +35,7 @@ $stmt->close();
 </head>
 <body>
     <nav>
-        <div class="logo"><img src="./imgs/navikona.png" alt=""></div>
+        <div class="logo"><a href="index.php"><img src="./imgs/navikona.png" alt=""></a></div>
         <ol>
             <li class="active">
                 <a href="index.php">Strona Głowna </a>
