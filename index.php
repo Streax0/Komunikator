@@ -62,12 +62,12 @@ $stmt->close();
                 </button>
             </li>
         </ol>
+        <div id="menu-div" aria-hidden="true">
+            <a href="index.php">Strona główna</a>
+            <a href="settings.php">Ustawienia</a>
+            <a href="wyloguj.php">Wyloguj</a>
+        </div>
     </nav>
-    <div id="menu-div" aria-hidden="true">
-        <a href="index.php">Strona główna</a>
-        <a href="settings.php">Ustawienia</a>
-        <a href="wyloguj.php">Wyloguj</a>
-    </div>
     <div id="bg-div"></div>
     <section id="left">
         <div class="chat">

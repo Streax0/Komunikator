@@ -385,6 +385,7 @@ footer a {
   font-weight: 600;
   text-decoration: none;
   transition: background-color 0.2s ease, color 0.2s ease;
+
 }
 
 #menu-div a:hover,
@@ -659,7 +660,7 @@ main section div:nth-of-type(2) ol li {
     height: 60px;
     min-height: 60px;
     position: relative;
-    z-index: 1003;
+    z-index: 1005;
     padding: 0 12px;
   }
   nav ol {
@@ -793,11 +794,12 @@ main section div:nth-of-type(2) ol li {
   }
   #menu-div {
     display: block;
-    position: fixed;
-    top: 60px; 
-    left: 0;
+    position: absolute;
+    top: 100%;
+    right: 12px;
+    left: auto;
     box-sizing: border-box;
-    width: min(360px, 100%);
+    width: min(360px, calc(100vw - 24px));
     max-height: calc(100vh - 60px);
     padding: 10px;
     overflow-y: auto;
@@ -808,7 +810,7 @@ main section div:nth-of-type(2) ol li {
     transform: translateY(-110%);
     visibility: hidden;
     transition: transform 0.4s ease-out, visibility 0.4s;
-    z-index: 1002;
+    z-index: 1;
   }
 
   #menu-div.otwarte {
@@ -827,7 +829,7 @@ main section div:nth-of-type(2) ol li {
     opacity: 0; 
     pointer-events: none; 
     transition: opacity 0.4s ease-in-out; 
-    z-index: 1001;
+    z-index: 1003;
   }
   main {
     position: relative;
@@ -852,7 +854,7 @@ main section div:nth-of-type(2) ol li {
     width: max(52px, 6vw); 
     height: calc(100vh - 80px); 
     background-color: #2563eb; 
-    z-index: 1004; 
+    z-index: 1002;
     text-align: center;
     font-size: 1.5rem;
     line-height: 36px;
