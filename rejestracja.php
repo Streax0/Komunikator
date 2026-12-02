@@ -141,8 +141,8 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
         <aside class="login-intro" aria-label="Informacje o komunikatorze">
             <div class="intro-content">
-                <p class="eyebrow">Twój komunikator</p>
-                <h2>Rozmawiaj.<br><strong>Dziel się.</strong><br>Bądź blisko.</h2>
+                <p class="eyebrow">Komunikator</p>
+                <h2>Prywatność<br><strong>BW</strong><br>Klasa</h2>
                 <p>Wszystkie ważne rozmowy w jednym, bezpiecznym miejscu.</p>
             </div>
             <div class="intro-icon" aria-hidden="true"></div>

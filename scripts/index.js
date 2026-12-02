@@ -26,3 +26,4 @@ sidebutton.addEventListener("click", () => {
         sidecontent.style.display = "block";
     }
 })
+

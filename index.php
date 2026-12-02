@@ -80,6 +80,11 @@ $stmt->close();
             <button class="join-room-btn">Dołącz do Pokoju</button>
             <p class="room-status"></p>
         </div>
+        <section class="saved-rooms">
+            <h2>Zapisane pokoje</h2>
+            <div id="saved-rooms-list"></div>
+            <p id="saved-rooms-status" aria-live="polite"></p>
+        </section>
     </section>
     <section id="side">
         <button id="sidebutton">↷</button> 
@@ -97,9 +102,19 @@ $stmt->close();
     </section>
     <main>
         <p id="main-placeholder">Wybierz pokój lub utwórz nowy, aby rozpocząć rozmowę.</p>
+        <div class="ustawienia-pokoju">
+            <p>Ustawienia pokoju</p>
+            <div class="ustawienia-pokoju-content">
+                <label for="room-name">Nazwa pokoju:</label>
+                <input type="text" id="room-name" maxlength="100" placeholder="Wprowadź nazwę pokoju"> <br>
+                <label for="room-expiration">Czas ważności kodu (w godzinach):</label>
+                <input type="number" id="room-expiration" min="1" max="720" step="1" placeholder="Wprowadź czas trwania">
+                <button id="save-room-settings">Zapisz ustawienia</button>
+            </div>
+        </div>
         <section id='main-content'>
             <div class="room">
-                <h1>Pokój</h1>
+                <h1 id="room-title">Pokój</h1>
                 <div>
                     <p>Kod pokoju: <span id="room-code"></span></p>
                     <button id="link-copy">Skopiuj Kod</button>

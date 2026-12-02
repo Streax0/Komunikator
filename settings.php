@@ -80,12 +80,12 @@ if ($savedSettings) {
                 </button>
             </li>
         </ol>
+        <div id="menu-div" aria-hidden="true">
+            <a href="index.php">Strona główna</a>
+            <a href="settings.php">Ustawienia</a>
+            <a href="wyloguj.php">Wyloguj</a>
+        </div>
     </nav>
-    <div id="menu-div" aria-hidden="true">
-        <a href="index.php">Strona główna</a>
-        <a href="settings.php">Ustawienia</a>
-        <a href="wyloguj.php">Wyloguj</a>
-    </div>
     <div id="bg-div"></div>
     <section id="left">
         <div id="menu">
@@ -98,6 +98,21 @@ if ($savedSettings) {
             <li><button class="menub" >Ustawienia wyglądu</button></li>
 
         </ul>
+    </section>
+     <section id="side">
+        <button id="sidebutton">↷</button> 
+        <div id="side-content">
+            <p>Side Panel</p>
+            <div class="menuside">
+            <ul>
+                <li><button class="menub" >Ustawienia konta</button></li>
+                <li><button class="menub" >Ustawienia prywatności</button></li>
+                <li><button class="menub" >Ustawienia powiadomień</button></li>
+                <li><button class="menub" >Ustawienia wyglądu</button></li>
+            </ul>
+            </div>
+        </div>
+        
     </section>
     <main>
     <section class='ekrany' id="ekran1">

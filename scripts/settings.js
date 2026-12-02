@@ -118,3 +118,22 @@ if (themeToggle) {
 
 bindPasswordForm();
 bindSettingsForm();
+
+
+
+
+const sidebutton = document.getElementById("sidebutton");
+
+sidebutton.addEventListener("click", () => {
+    const sidepanel = document.getElementById("side");
+    const sidecontent = document.getElementById("side-content");
+    if (sidepanel.style.width === "250px") {
+        sidepanel.style.width = "52px";
+        sidebutton.innerHTML = "↷";
+        sidecontent.style.display = "none";
+    } else {
+        sidepanel.style.width = "250px";
+        sidebutton.innerHTML = "⤬"; 
+        sidecontent.style.display = "block";
+    }
+})

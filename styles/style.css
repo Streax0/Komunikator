@@ -305,6 +305,40 @@ main {
   transition: background-color 0.2s ease, background-position 0.45s ease;
 }
 
+.saved-rooms {
+  margin: 18px 4px;
+  color: #fff;
+}
+
+.saved-rooms h2 {
+  font-size: 1rem;
+}
+
+#saved-rooms-list {
+  display: grid;
+  gap: 8px;
+}
+
+.saved-room-button {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid rgb(255 255 255 / 45%);
+  border-radius: 8px;
+  background: rgb(255 255 255 / 12%);
+  color: #fff;
+  text-align: left;
+  cursor: pointer;
+}
+
+.saved-room-button:hover:not(:disabled) {
+  background: rgb(255 255 255 / 25%);
+}
+
+.saved-room-button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
 .room-code-input {
   box-sizing: border-box;
   width: 100%;
@@ -637,6 +671,44 @@ main section div:nth-of-type(2) ol li {
   transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
+.ustawienia-pokoju {
+  display: none;
+  box-sizing: border-box;
+  width: min(85%, 540px);
+  padding: 32px 28px;
+  color: #1e3a8a;
+  font-weight: 600;
+  font-size: 1.35rem;
+  line-height: 1.5;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 16px 36px rgba(15, 23, 42, 0.15);
+  text-align: center;
+  margin: auto;
+}
+
+.ustawienia-pokoju-content input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 8px;
+  background: rgba(204, 201, 201, 0.88);
+  backdrop-filter: blur(12px);
+  box-shadow: none;
+  font-size: 1rem;
+  font-weight: 400;
+  color: #1e3a8a;
+  margin-right: 100px;
+}
+#room-name {
+  margin-top: 12px;
+}
+
+#room-name, #room-expiration {
+  margin-bottom: 12px;
+}
 
 @keyframes fadeIn {
   from { 
@@ -906,9 +978,7 @@ main section div:nth-of-type(2) ol li {
   nav ol li input[type="text"]:focus {
     width: clamp(80px, 27vw, 120px);
   }
-  #left {
-    padding: 14px 8px 20px;
-  }
+
   div.chat {
     width: 100%;
     margin: 8px 0;

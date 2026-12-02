@@ -34,6 +34,8 @@ CREATE TABLE IF NOT EXISTS `pokoje` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `kod` char(8) NOT NULL,
   `utworzyl_id` int(11) NOT NULL,
+  `nazwa` varchar(100) NOT NULL DEFAULT 'Pokój',
+  `wygasa` datetime DEFAULT NULL,
   `utworzono` timestamp NOT NULL DEFAULT current_timestamp(),
   PRIMARY KEY (`id`),
   UNIQUE KEY `kod` (`kod`),

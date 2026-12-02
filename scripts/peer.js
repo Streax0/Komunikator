@@ -1,11 +1,17 @@
+let activeP2PCleanup = null;
+
 window.startP2PChat = function(room) {
+    if (activeP2PCleanup) {
+        activeP2PCleanup();
+    }
+
     const status = document.getElementById('p2p-status');
     const messages = document.getElementById('p2p-messages');
     const form = document.getElementById('p2p-chat-form');
     const messageInput = document.getElementById('p2p-message');
     const roomId = Number(room.room_id);
     let peerId = room.peer_id ? Number(room.peer_id) : null;
-    let lastSignalId = 0;
+    let lastSignalId = Number(room.signal_cursor) || 0;
     let polling = false;
     let closed = false;
     let dataChannel = null;
@@ -18,13 +24,35 @@ window.startP2PChat = function(room) {
     const peerConnection = new RTCPeerConnection({
         iceServers: [{ urls: 'stun:stun.l.google.com:19302' }]
     });
+    let submitHandler = null;
+
+    function cleanup() {
+        if (closed) {
+            return;
+        }
+
+        closed = true;
+        peerConnection.close();
+        if (submitHandler) {
+            form.removeEventListener('submit', submitHandler);
+        }
+        if (activeP2PCleanup === cleanup) {
+            activeP2PCleanup = null;
+        }
+    }
+
+    activeP2PCleanup = cleanup;
+    window.addEventListener('pagehide', cleanup, { once: true });
 
     function showStatus(text) {
         status.textContent = text;
     }
 
     function showError(error) {
-        
+        if (closed) {
+            return;
+        }
+
         showStatus('Błąd połączenia. Odśwież stronę i spróbuj ponownie.');
     }
 
@@ -130,12 +158,21 @@ window.startP2PChat = function(room) {
                 throw new Error(data.error || 'Nie udało się pobrać sygnałów.');
             }
 
+            if (closed) {
+                return;
+            }
+
             for (const signal of data.signals) {
+                if (closed) {
+                    break;
+                }
                 lastSignalId = signal.id;
                 await receiveSignal(signal);
             }
         } catch (error) {
-            showError(error);
+            if (!closed) {
+                showError(error);
+            }
         } finally {
             polling = false;
             if (!closed) {
@@ -145,7 +182,7 @@ window.startP2PChat = function(room) {
     }
 
     peerConnection.onicecandidate = function(event) {
-        if (event.candidate) {
+        if (!closed && event.candidate) {
             sendSignal('ice', event.candidate.toJSON()).catch(showError);
         }
     };
@@ -162,7 +199,7 @@ window.startP2PChat = function(room) {
         }
     };
 
-    form.addEventListener('submit', function(event) {
+    submitHandler = function(event) {
         event.preventDefault();
         const text = messageInput.value.trim();
         if (!text || !dataChannel || dataChannel.readyState !== 'open') {
@@ -173,12 +210,8 @@ window.startP2PChat = function(room) {
         addMessage(text, 'Ty');
         messageInput.value = '';
         messageInput.focus();
-    });
-
-    window.addEventListener('pagehide', function() {
-        closed = true;
-        peerConnection.close();
-    });
+    };
+    form.addEventListener('submit', submitHandler);
 
     async function createOffer() {
         dataChannel = peerConnection.createDataChannel('wiadomosci');
@@ -193,7 +226,11 @@ window.startP2PChat = function(room) {
     }
 
     if (room.role === 'guest') {
-        createOffer().catch(showError);
+        createOffer().catch(function(error) {
+            if (!closed) {
+                showError(error);
+            }
+        });
     } else {
         showStatus('Czekam na połączenie drugiej osoby...');
     }
