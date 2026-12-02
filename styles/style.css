@@ -48,6 +48,7 @@ nav {
   background-color: #2563eb;
   opacity: 0.93;
   box-shadow: 0 2px 8px rgb(0 0 0 / 15%);
+  z-index: 1010;
 }
 
 nav div.logo {
