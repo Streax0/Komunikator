@@ -240,6 +240,7 @@ nav ol li#burger {
   scrollbar-color: #93c5fd #1d4ed8;
   scrollbar-width: thin;
   position: relative;
+  transition: width 0.3s ease;
 }
 
 #left::-webkit-scrollbar, #side::-webkit-scrollbar {
@@ -288,7 +289,7 @@ main {
   background-color: rgb(255 255 255 / 12%);
   text-align: center;
   cursor: pointer;
-  transition: background-color 0.2s ease, border-color 0.2s ease;
+  transition: background-color 0.2s ease, border-color 0.2s ease, background-position 0.45s ease, width 0.3s ease;
   margin: 10px 0;
 }
 
@@ -465,6 +466,7 @@ section#side {
   font-size: 1.5rem;
   line-height: 36px;
   color: white;
+  transition: width 0.3s ease;
 }
 
 .room #room-code {
@@ -859,6 +861,7 @@ main section div:nth-of-type(2) ol li {
     font-size: 1.5rem;
     line-height: 36px;
     color: white;
+    transition: width 0.3s ease;
   }
 
   section#side  #sidebutton {
