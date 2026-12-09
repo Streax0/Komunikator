@@ -309,10 +309,22 @@ main {
 .saved-rooms {
   margin: 18px 4px;
   color: #fff;
+  min-height: 54px;
+  padding: 12px;
+  font-weight: 700;
+  line-height: 1.45;
+  border-radius: 14px;
+  border: 1px solid rgb(255 255 255 / 35%);
+  background-color: rgb(255 255 255 / 15%);
+  text-align: center;
 }
 
 .saved-rooms h2 {
   font-size: 1rem;
+}
+
+.saved-rooms button {
+  margin-top: 5px;
 }
 
 .saved-rooms-list {
