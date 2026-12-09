@@ -1,3 +1,7 @@
+//AI wygenerowane przez Piotrucia Adamczyka z Lacka kolo zabki 
+
+//kappi kaka
+
 
 /* ---------- Card data: name, strength, row (0 close, 1 ranged, 2 siege, -1 special), ability, hero, copies ---------- */
 const POOL=[
