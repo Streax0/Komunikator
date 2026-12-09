@@ -23,8 +23,8 @@ Projekt ma na celu przećwiczenie poznanych już metod i języków programowania
 
 ![HTML5](https://shields.io)
 ![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![PHP](https://shields.io)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP 8](https://shields.io)
 ![MySQL](https://shields.io)
 
 * **HTML**
@@ -123,4 +123,3 @@ Kod można przeglądać, pobierać i modyfikować wyłącznie w celach prywatnyc
 | [![Streax0](https://shields.io)](https://github.com) | HTML, CSS, JS, PHP, SQL |
 | [![luqiszkola-lang](https://shields.io)](https://github.com) | HTML, CSS, JS, PHP |
 | [![qtc-source](https://shields.io)](https://github.com) | HTML, CSS (projektowanie większości `@media`), grafiki |
-
