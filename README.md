@@ -2,10 +2,6 @@
 
 > **Baśka Message** is a web-based messaging app built with PHP and MariaDB/MySQL. It currently includes account registration and login, plus an early version of the application interface.
 
-![Status](https://shields.io)
-![Kwalifikacja](https://shields.io)
-![Licencja](https://shields.io)
-
 ![Baśka Message logo](imgs/logo.png)
 
 ---
@@ -21,11 +17,13 @@ Projekt ma na celu przećwiczenie poznanych już metod i języków programowania
 
 ## Użyte technologie
 
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP 8](https://shields.io)
-![MySQL](https://shields.io)
+<p>
+  <img src="https://githubusercontent.com" alt="HTML5" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="CSS3" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="JavaScript" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="PHP 8" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="MySQL" width="40" height="40" />
+</p>
 
 * **HTML**
 * **JavaScript**
@@ -120,6 +118,6 @@ Kod można przeglądać, pobierać i modyfikować wyłącznie w celach prywatnyc
 
 | Autor | Zakres prac |
 | :--- | :--- |
-| [![Streax0](https://shields.io)](https://github.com) | HTML, CSS, JS, PHP, SQL |
-| [![luqiszkola-lang](https://shields.io)](https://github.com) | HTML, CSS, JS, PHP |
-| [![qtc-source](https://shields.io)](https://github.com) | HTML, CSS (projektowanie większości `@media`), grafiki |
+| <img src="https://githubusercontent.com" width="18" height="18" /> **Streax0** | HTML, CSS, JS, PHP, SQL |
+| <img src="https://githubusercontent.com" width="18" height="18" /> **luqiszkola-lang** | HTML, CSS, JS, PHP |
+| <img src="https://githubusercontent.com" width="18" height="18" /> **qtc-source** | HTML, CSS (projektowanie większości `@media`), grafiki |
