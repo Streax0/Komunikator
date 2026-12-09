@@ -19,18 +19,18 @@ const wylogujBtn = document.getElementById("wyloguj").addEventListener("click", 
         <p>Czy na pewno chcesz się wylogować?</p>
         <button id="potwierdz-wylogowanie">Tak</button>
         <button id="anuluj-wylogowanie">Nie</button>
-    </div></section>`;
-    document.body.insertAdjacentHTML('beforeend', popup);
+    </div></section>`; //kod html popup
+    document.body.insertAdjacentHTML('beforeend', popup); //dodaje popup na koncu kodu, w stylach zrobione aby byl na srodku
     const potwierdzWylogowanie = document.getElementById("potwierdz-wylogowanie");
     const anulujWylogowanie = document.getElementById("anuluj-wylogowanie");
     if (potwierdzWylogowanie && anulujWylogowanie) {
         potwierdzWylogowanie.addEventListener("click", () => {
-        window.location.replace("wyloguj.php");
+        window.location.replace("wyloguj.php"); //przekierowanie linku do strony wyloguj.php
         });
         anulujWylogowanie.addEventListener("click", () => {
             popupremove = document.getElementById("popup-section");
             if (popupremove) {
-                popupremove.remove();
+                popupremove.remove(); //usuwa element na stronie
             }
         });
 

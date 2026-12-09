@@ -1,3 +1,5 @@
+    //Kod wuja lukiego 
+
 (function () {
     const storageKey = "komunikator-theme";
     const root = document.documentElement;

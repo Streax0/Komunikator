@@ -1,9 +1,12 @@
 <?php
-include 'db/db.php';
+include 'db/db.php'; //wymaganie polaczenia z baza danych
 
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
+
+
+//sprawdzanie poperawnosci danych, utworzenie sesji i przekierowanie do indexu jesli poprawne
 $successMessage = $_SESSION["successMessage"] ?? "";
 unset($_SESSION["successMessage"]);
 
@@ -102,13 +105,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     </main>
 
     <script>
+        // wyswietlanie kodu bledu 
       const emailError = <?php echo json_encode($error); ?>;
       if (emailError) {
         document.getElementById("errorblock").innerHTML = emailError;
       }
-
-    
-;
     </script>
     <script src="scripts/login.js"></script>
 </body>

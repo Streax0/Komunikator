@@ -30,7 +30,10 @@
         </aside>
     </main>
     </body>
+
+
     <script>
+        //Skrypty ktore obsluguja przyciski na stronie
         const naklikniety = document.getElementById("przycisk").addEventListener('click', () => {
             window.location.replace("index.php")
         })

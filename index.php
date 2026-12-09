@@ -1,5 +1,5 @@
 <?php
-require_once './db/db.php';
+require_once './db/db.php'; //wymaganie polaczenia z baza danych
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }

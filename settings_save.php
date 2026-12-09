@@ -1,8 +1,11 @@
+<!-- skrypt wujka lukiego -->
+
+
 <?php
 require_once './db/db.php';
 
 if (session_status() === PHP_SESSION_NONE) {
-    session_start();
+    session_start();  //obsluga sesji uzytkownika
 }
 
 header('Content-Type: application/json; charset=utf-8');

@@ -2,7 +2,7 @@
 header("Content-Type: application/json; charset=utf-8");
 
 if (session_status() === PHP_SESSION_NONE) {
-    session_start();
+    session_start(); //zarzadzanie sesja uzytkownika
 }
 
 function signalResponse($status, $data)
@@ -13,7 +13,7 @@ function signalResponse($status, $data)
 }
 
 if (!isset($_SESSION["user_id"])) {
-    signalResponse(401, ["error" => "Musisz być zalogowany."]);
+    signalResponse(401, ["error" => "Musisz być zalogowany."]); //wymaga loginu 
 }
 
 $request = json_decode(file_get_contents("php://input"), true);
@@ -24,7 +24,7 @@ if (!in_array($action, ["send", "poll"], true) || $roomId === false || $roomId <
     signalResponse(400, ["error" => "Nieprawidłowe żądanie sygnalizacji."]);
 }
 
-require_once __DIR__ . "/../db/db.php";
+require_once __DIR__ . "/../db/db.php"; //wymaganie polaczenia z baza danych
 
 try {
 $userId = (int) $_SESSION["user_id"];

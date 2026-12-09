@@ -2,7 +2,7 @@
 header("Content-Type: application/json; charset=utf-8");
 
 if (session_status() === PHP_SESSION_NONE) {
-    session_start();
+    session_start(); //jesli nie ma sesji uzytkownika, to ja stratuje
 }
 
 function roomResponse($status, $data)
@@ -12,22 +12,22 @@ function roomResponse($status, $data)
     exit;
 }
 
-function roomSignalCursor($conn, $roomId, $userId)
+function roomSignalCursor($conn, $roomId, $userId)   
 {
     $stmt = $conn->prepare(
         "SELECT COALESCE(MAX(id), 0) AS signal_cursor
-        FROM sygnaly_p2p WHERE pokoj_id = ? AND odbiorca_id = ?"
+        FROM sygnaly_p2p WHERE pokoj_id = ? AND odbiorca_id = ?" //Zapytanie do bazy danych 
     );
     $stmt->bind_param("ii", $roomId, $userId);
-    $stmt->execute();
+    $stmt->execute(); //wykonanie zapytania
     $cursor = (int) $stmt->get_result()->fetch_assoc()["signal_cursor"];
-    $stmt->close();
+    $stmt->close(); //zamkniecie polaczenia z baza danych
 
     return $cursor;
 }
 
 if (!isset($_SESSION["user_id"])) {
-    roomResponse(401, ["error" => "Musisz być zalogowany."]);
+    roomResponse(401, ["error" => "Musisz być zalogowany."]); //jesli nie ma user_id w obecnej sesji, wywali bląd
 }
 
 $room = json_decode(file_get_contents("php://input"), true);
@@ -36,7 +36,7 @@ $code = is_array($room) ? ($room["code"] ?? "") : "";
 $settings = is_array($room) && is_array($room["settings"] ?? null) ? $room["settings"] : [];
 
 if (!is_string($action) || !in_array($action, ["create", "join", "list", "open"], true)) {
-    roomResponse(400, ["error" => "Nieprawidłowa akcja."]);
+    roomResponse(400, ["error" => "Nieprawidłowa akcja."]); //jesli akcja nie jest zdefiniowana w liscie, wywali error
 }
 
 $roomId = filter_var(
@@ -74,7 +74,7 @@ if ($action === "create") {
     $expiresAt = gmdate("Y-m-d H:i:s", time() + ($expirationHours * 3600));
 }
 
-require_once __DIR__ . "/../db/db.php";
+require_once __DIR__ . "/../db/db.php"; //wymaga polaczenie z baza danych, ktore jest zdefiniowane w pliku db.php
 
 $userId = (int) $_SESSION["user_id"];
 $transactionStarted = false;

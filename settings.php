@@ -1,16 +1,16 @@
 <?php
 require_once './db/db.php';
 if (session_status() === PHP_SESSION_NONE) {
-    session_start();
+    session_start(); //obsluga sesji uzytkownika
 }
 
 if (!isset($_SESSION['user_id'])) {
-    header("Location: logowanie.php");
+    header("Location: logowanie.php"); //przeniesienie na strone logowania
     exit;
 }
 
 if (empty($_SESSION['settings_csrf'])) {
-    $_SESSION['settings_csrf'] = bin2hex(random_bytes(32));
+    $_SESSION['settings_csrf'] = bin2hex(random_bytes(32)); //generowanie tokenu CSRF
 }
 
 $settings = [

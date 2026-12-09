@@ -1,13 +1,14 @@
 <?php
-include 'db/db.php';
+require_once 'db/db.php'; //wymaganie polaczenia z baza danych
 
-$successMessage = "";
+$successMessage = ""; //definicja zmiennych
 $errorMessage = "";
 
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
 
+//formatowanie i walidacja formularza rejestrujacego, oraz wyslanie go do bazy danych
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
     $email = trim($_POST["email"] ?? "");
     $name = trim($_POST["name"] ?? "");

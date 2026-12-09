@@ -31,6 +31,7 @@
     </main>
     </body>
     <script>
+        //obsluga przycisku
         const klikanie = document.getElementById("GwentBTN").addEventListener('click', () => {
             window.location.replace("../indexgwint.php")
         })

@@ -1,4 +1,4 @@
-
+<!-- kod zrobiony przez piotrucia  -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
