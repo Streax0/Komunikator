@@ -2,8 +2,13 @@
 const csrfToken = document.querySelector('meta[name="csrf-token"]')?.content ?? "";
 const savedSettings = window.savedSettings ?? {};
 
-async function saveSettings(payload) {
-    const response = await fetch("settings_save.php", {
+
+
+
+
+//kod wujka lukiego 
+async function saveSettings(payload) { //funckcja zapisujaca ustawienia do bazy danych 
+    const response = await fetch("settings_save.php", { //zmienna zostaje utworzona po przetworzeniu innej strony
         method: "POST",
         headers: {
             "Content-Type": "application/json",
@@ -39,6 +44,7 @@ przyciski.forEach((przycisk, index) => {
     });
 });
 
+//kod lukiego
 
 function bindSettingsForm() {
     document.querySelectorAll("[data-settings-form]").forEach(form => {
@@ -79,7 +85,9 @@ function bindSettingsForm() {
 
 function bindPasswordForm() {
     const form = document.getElementById("password-form");
-    if (!form) return;
+    if (!form){
+        return
+    };
 
     form.addEventListener("submit", async event => {
         event.preventDefault();
@@ -124,7 +132,10 @@ bindSettingsForm();
 
 const sidebutton = document.getElementById("sidebutton");
 
-sidebutton.addEventListener("click", () => {
+
+
+
+sidebutton.addEventListener("click", () => { //funckja, ktora po nacisnieciu przycisku , pobiera elementy i sprawdza ich style, i na podstawie sylow, wysuwa lub chowa side panel
     const sidepanel = document.getElementById("side");
     const sidecontent = document.getElementById("side-content");
     if (sidepanel.style.width === "250px") {
